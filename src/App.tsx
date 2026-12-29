@@ -21,15 +21,7 @@ if (currentPage === 'story') {
     </>
   );
 }
-if (currentPage === 'story') {
-  return (
-    <>
-      <Navbar setCurrentPage={setCurrentPage} />
-      <OurStory />
-      <Footer />
-    </>
-  );
-}
+
 
 if (currentPage === 'mission') {
   return (

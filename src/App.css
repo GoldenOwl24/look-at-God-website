@@ -432,7 +432,26 @@ footer p {
     flex-direction: column;
     gap: 10px;
   }
+}
 
+/* Centre shared footer on tablet screens */
+@media (min-width: 601px) and (max-width: 1000px) {
+  .site-footer {
+    padding: 70px 8% 30px;
+    text-align: center;
+  }
+
+  .footer-brand {
+    max-width: 600px;
+    margin: 0 auto 50px;
+  }
+
+  .footer-bottom {
+    justify-content: center;
+    text-align: center;
+    gap: 12px 30px;
+  }
+}
 /* Keep website text colours consistent across devices */
 
 body,
@@ -495,7 +514,7 @@ body,
 .mission-section {
   forced-color-adjust: none;
 }
-}
+
 
 
 
