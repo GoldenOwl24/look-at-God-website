@@ -1,0 +1,88 @@
+
+.mission-hero {
+  background: #203D35;
+  color: #F5F0E7;
+  padding: 130px 12%;
+  min-height: 480px;
+}
+
+.mission-hero .eyebrow {
+  color: #C3D0B9;
+}
+
+.mission-hero h1 {
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.15;
+  max-width: 800px;
+  margin-bottom: 28px;
+}
+
+.mission-hero > p:last-child {
+  max-width: 620px;
+  color: #DCE5D5;
+  line-height: 1.9;
+}
+
+.mission-statement,
+.vision-section {
+  padding: 110px 12%;
+}
+
+.mission-statement {
+  background: #DCE5D5;
+}
+
+.mission-statement h2,
+.vision-section h2,
+.values-section h2,
+.welcome-section h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.3;
+  max-width: 850px;
+}
+
+.vision-section > p:last-child {
+  max-width: 650px;
+  margin-top: 25px;
+  line-height: 1.9;
+  color: #63736A;
+}
+
+.mission-page .values-section {
+  background: #F5F0E7;
+}
+
+.mission-page .values-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.welcome-section {
+  background: #EAE4D8;
+  padding: 100px 12%;
+}
+
+.welcome-section p {
+  max-width: 620px;
+  margin-top: 20px;
+  line-height: 1.9;
+  color: #63736A;
+}
+
+@media (max-width: 800px) {
+  .mission-hero,
+  .mission-statement,
+  .vision-section,
+  .welcome-section {
+    padding: 80px 7%;
+  }
+
+  .mission-page .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .mission-page .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
