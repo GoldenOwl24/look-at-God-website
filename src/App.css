@@ -368,15 +368,21 @@ footer p {
 }
 
 /* Shared website footer */
+
+/* Shared website footer */
 .site-footer {
+  width: 100%;
   background: #203D35;
   color: #F5F0E7;
-  padding: 75px 12% 28px;
+  padding: 75px 8% 28px;
+  text-align: center;
 }
 
 .footer-brand {
-  max-width: 500px;
-  margin-bottom: 65px;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 55px;
+  text-align: center;
 }
 
 .footer-logo {
@@ -405,12 +411,15 @@ footer p {
 }
 
 .footer-bottom {
+  width: 100%;
   border-top: 1px solid #536B60;
   padding-top: 24px;
   display: flex;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
 }
 
 .footer-bottom p {
@@ -425,95 +434,10 @@ footer p {
   }
 
   .footer-brand {
-    margin-bottom: 45px;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
-    gap: 10px;
+    margin-bottom: 40px;
   }
 }
 
-/* Centre shared footer on tablet screens */
-@media (min-width: 601px) and (max-width: 1000px) {
-  .site-footer {
-    padding: 70px 8% 30px;
-    text-align: center;
-  }
-
-  .footer-brand {
-    max-width: 600px;
-    margin: 0 auto 50px;
-  }
-
-  .footer-bottom {
-    justify-content: center;
-    text-align: center;
-    gap: 12px 30px;
-  }
-}
-/* Keep website text colours consistent across devices */
-
-body,
-#root {
-  color: #203D35;
-  background-color: #F5F0E7;
-}
-
-.intro-section,
-.values-section,
-.initiative-section {
-  color: #203D35;
-}
-
-.intro-section h1,
-.intro-section h2,
-.intro-section h3,
-.values-section h1,
-.values-section h2,
-.values-section h3,
-.initiative-section h1,
-.initiative-section h2,
-.initiative-section h3 {
-  color: #203D35;
-}
-
-.mission-section {
-  color: #203D35;
-}
-
-.mission-section h1,
-.mission-section h2,
-.mission-section h3 {
-  color: #203D35;
-}
-
-p {
-  color: inherit;
-}
-/* Prevent automatic dark-mode colour changes */
-
-:root,
-html,
-body,
-#root {
-  color-scheme: only light !important;
-  forced-color-adjust: none;
-}
-
-body,
-#root {
-  background-color: #F5F0E7 !important;
-  color: #203D35 !important;
-}
-
-.story-page,
-.intro-section,
-.values-section,
-.initiative-section,
-.mission-section {
-  forced-color-adjust: none;
-}
 
 
 
