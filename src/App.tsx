@@ -153,13 +153,7 @@ if (currentPage === 'contact') {
         </p>
       </section>
 
-      <footer id="contact">
-        <h2>LOOK AT GOD.</h2>
-        <p>Christ at the centre. Grace for the journey.</p>
-        <p className="footer-small">
-          © {new Date().getFullYear()} LOOK AT GOD. All rights reserved.
-        </p>
-      </footer>
+      <Footer />
     </main>
     
   );

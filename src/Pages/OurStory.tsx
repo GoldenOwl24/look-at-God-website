@@ -120,8 +120,7 @@ function OurStory() {
           they do not have to walk it without hope.
         </p>
 
-        <h3>LOOK AT GOD.</h3>
-        <span>Christ at the centre.</span>
+       
       </section>
 
     </main>
