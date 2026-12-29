@@ -6,7 +6,7 @@
   font-family: 'DM Sans', sans-serif;
   color: #203D35;
   background: #F5F0E7;
-  color-scheme: light;
+  color-scheme: only light;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -22,7 +22,7 @@
 html {
   scroll-behavior: smooth;
   background: #F5F0E7;
-  color-scheme: light;
+  color-scheme: only light;
 }
 
 body {
@@ -432,6 +432,69 @@ footer p {
     flex-direction: column;
     gap: 10px;
   }
+
+/* Keep website text colours consistent across devices */
+
+body,
+#root {
+  color: #203D35;
+  background-color: #F5F0E7;
+}
+
+.intro-section,
+.values-section,
+.initiative-section {
+  color: #203D35;
+}
+
+.intro-section h1,
+.intro-section h2,
+.intro-section h3,
+.values-section h1,
+.values-section h2,
+.values-section h3,
+.initiative-section h1,
+.initiative-section h2,
+.initiative-section h3 {
+  color: #203D35;
+}
+
+.mission-section {
+  color: #203D35;
+}
+
+.mission-section h1,
+.mission-section h2,
+.mission-section h3 {
+  color: #203D35;
+}
+
+p {
+  color: inherit;
+}
+/* Prevent automatic dark-mode colour changes */
+
+:root,
+html,
+body,
+#root {
+  color-scheme: only light !important;
+  forced-color-adjust: none;
+}
+
+body,
+#root {
+  background-color: #F5F0E7 !important;
+  color: #203D35 !important;
+}
+
+.story-page,
+.intro-section,
+.values-section,
+.initiative-section,
+.mission-section {
+  forced-color-adjust: none;
+}
 }
 
 

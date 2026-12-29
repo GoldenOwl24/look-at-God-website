@@ -54,30 +54,41 @@ export default function Contact() {
         </div>
       </section>
 
-      <section className="founder-section">
-        <p className="eyebrow">A MESSAGE FROM THE FOUNDER</p>
-        <h2>Why this matters to me.</h2>
+      
+<section className="founder-section">
+  <div className="founder-inner">
+    <p className="eyebrow">A MESSAGE FROM THE FOUNDER</p>
 
-        <p>
-          LOOK AT GOD was born from a desire to see a different
-          approach to accountability and personal growth.
-          One that does not reduce people to their struggles,
-          measure their worth through streaks or leave them
-          feeling defined by their failures.
-        </p>
+    <h2>Why this matters to me.</h2>
 
-        <p>
-          I believe there is more to life than the battles we face.
-          Through Christ, we can discover grace, truth, purpose
-          and a relationship that transforms the way we live.
-        </p>
+    <div className="founder-message">
+      <p>
+        LOOK AT GOD was born from a desire to see a different
+        approach to accountability and personal growth.
+        One that does not reduce people to their struggles,
+        measure their worth through streaks or leave them
+        feeling defined by their failures.
+      </p>
 
-        <p>
-          My hope is that LOOK AT GOD will encourage people
-          to look beyond their struggles and towards the One
-          who gives life its meaning.
-        </p>
-      </section>
+      <p>
+        I believe there is more to life than the battles we face.
+        Through Christ, we can discover grace, truth, purpose
+        and a relationship that transforms the way we live.
+      </p>
+
+      <p>
+        My hope is that LOOK AT GOD will encourage people
+        to look beyond their struggles and towards the One
+        who gives life its meaning.
+      </p>
+    </div>
+
+    <div className="founder-signature">
+      LOOK AT GOD.
+    </div>
+  </div>
+</section>
+
 
       <section className="contact-closing">
         <h2>You are welcome here.</h2>
